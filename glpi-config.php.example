@@ -1,0 +1,32 @@
+<?php
+/**
+ * GLPI Database Configuration
+ * 
+ * Copy this file to glpi-config.php and update with your database credentials
+ * This file should NOT be committed to version control
+ */
+
+// Database Host
+define('DB_HOST', 'db');
+
+// Database Port
+define('DB_PORT', 3306);
+
+// Database Name
+define('DB_NAME', 'glpi');
+
+// Database User
+define('DB_USER', 'glpi');
+
+// Database Password
+define('DB_PASS', 'glpi');
+
+// Optional: PHP Configuration
+// Uncomment and modify as needed
+
+// ini_set('upload_max_filesize', '256M');
+// ini_set('post_max_size', '256M');
+// ini_set('memory_limit', '512M');
+// ini_set('max_execution_time', '600');
+
+?>

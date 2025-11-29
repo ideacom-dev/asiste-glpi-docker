@@ -20,7 +20,7 @@ services:
       retries: 10
 
   glpi:
-    image: glpi/glpi:latest
+    image: ideacom/asiste-glpi:latest
     container_name: asiste-glpi
     depends_on:
       db:
