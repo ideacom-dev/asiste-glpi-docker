@@ -1,0 +1,5 @@
+.env
+glpi-config.php
+*.env.local
+.DS_Store
+__pycache__
